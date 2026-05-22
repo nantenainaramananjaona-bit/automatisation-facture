@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automatisation Facture Avancée</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Générateur de Facture Avancé</h1>
+  
+  <div id="product-list">
+    <h2>Produits disponibles</h2>
+    <table id="products-table">
+      <thead>
+        <tr>
+          <th>Produit</th>
+          <th>Prix (€)</th>
+          <th>Stock</th>
+          <th>Quantité</th>
+          <th>Ajouter</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div id="cart">
+    <h2>Facture</h2>
+    <table id="invoice-table">
+      <thead>
+        <tr>
+          <th>Produit</th>
+          <th>Prix (€)</th>
+          <th>Quantité</th>
+          <th>Sous-total (€)</th>
+          <th>Supprimer</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p>Total général: <span id="total">0</span> €</p>
+    <button id="clear">Réinitialiser facture</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
